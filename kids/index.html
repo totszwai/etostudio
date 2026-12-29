@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>etostudio Kids</title>
+<meta name="description" content="etostudio Kids makes learning apps, games and picture books for young children.">
+<link rel="icon" href="../assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/logo/avatar_eto_icon_light.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<style>
+  :root { --ink: #00586f; --ink-soft: #3d6270; --bg: #fffef0; --line: #e6dcc0; --coral: #f07167; --coral-dark: #c45d45; --cerulean: #0081a7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: var(--ink); background: var(--bg); }
+  a { color: var(--cerulean); }
+  img { max-width: 100%; height: auto; }
+  main { max-width: 960px; margin: 0 auto; padding: 40px 20px 56px; }
+  h1 { font-size: clamp(1.8rem, 4.5vw, 2.4rem); line-height: 1.2; margin: 12px 0 8px; }
+  h2 { font-size: clamp(1.4rem, 3.5vw, 1.8rem); margin: 40px 0 16px; }
+  .lead { font-size: 1.1rem; margin: 0 0 8px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .top a { text-decoration: none; font-weight: 700; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 999px; font-weight: 800; text-decoration: none; background: var(--coral); color: #fff; box-shadow: 0 3px 0 var(--coral-dark); }
+  .soon { display: inline-block; padding: 4px 12px; border-radius: 999px; font-weight: 800; font-size: 0.9rem; background: #fdfcdc; border: 2px solid var(--line); color: var(--ink-soft); }
+  footer { margin-top: 48px; text-align: center; color: var(--ink-soft); font-size: 0.95rem; }
+  footer a { margin: 0 8px; }
+  body { background: #fff8ee; }
+  main { text-align: center; }
+  .logo { width: min(360px, 85%); margin: 24px auto 8px; display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; text-align: left; }
+  .tile { display: flex; flex-direction: column; background: #fff; border: 2px solid #fed9b7; border-radius: 22px; padding: 20px 22px; box-shadow: 0 6px 0 rgba(240, 113, 103, 0.10); }
+  .tile h3 { margin: 0 0 6px; font-size: 1.2rem; }
+  .tile p { margin: 0 0 14px; color: var(--ink-soft); }
+  .tile .emoji { font-size: 2rem; line-height: 1; margin-bottom: 8px; }
+  .tile .actions { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .books { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .book img { width: 100%; aspect-ratio: 5 / 8; object-fit: cover; object-position: center; border-radius: 14px; border: 2px solid var(--line); margin-bottom: 12px; }
+  .book.square img { aspect-ratio: 1 / 1; }
+  h2 { text-align: left; }
+  .links { font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="top" aria-label="Site"><a href="../">&larr; Home</a><a href="../studio/">etostudio</a></nav>
+  <img class="logo" src="../assets/logo/etostudio_kids_color.svg" alt="etostudio Kids" width="360" height="86">
+  <h1>Apps and books for little ones</h1>
+  <p class="lead">Gentle learning apps, playful games and picture books made for young children and their families.</p>
+
+  <h2>Apps &amp; games</h2>
+  <div class="grid">
+    <div class="tile">
+      <span class="emoji" aria-hidden="true">🧠</span>
+      <h3>BrainBurst Kids</h3>
+      <p>A simple, full-tab math practice app for young children, available as a Chrome extension. No ads, no accounts, no personal data collected.</p>
+      <div class="actions">
+        <a class="btn" href="../brainburst/">Visit BrainBurst Kids</a>
+        <a class="links" href="../brainburst/privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="tile">
+      <span class="emoji" aria-hidden="true">🐮</span>
+      <h3>Typing of the Barn</h3>
+      <p>A cute barn-animal typing game where kids practise typing while racing friendly farm animals.</p>
+      <div class="actions"><span class="soon">Coming soon</span></div>
+    </div>
+    <div class="tile">
+      <span class="emoji" aria-hidden="true">🔍</span>
+      <h3>Where is Chilly</h3>
+      <p>A calm, kid-friendly hidden-object and spot-the-difference game in a hand-drawn monochrome ink style.</p>
+      <div class="actions"><span class="soon">Coming soon</span></div>
+    </div>
+  </div>
+
+  <h2>Picture books</h2>
+  <div class="grid books">
+    <div class="tile book">
+      <img src="../assets/books/ember-the-clay-dragon.jpg" alt="Cover of Ember the Clay Dragon" width="600" height="960" loading="lazy">
+      <h3>Ember the Clay Dragon</h3>
+      <p>When little brother Eli accidentally snaps the tail off Zara's prized clay dragon, Zara learns how much better it feels to forgive.</p>
+      <div class="actions"><a class="btn" href="https://www.amazon.com/dp/B0HXXYZ29D" target="_blank" rel="noopener">See it on Amazon</a></div>
+    </div>
+    <div class="tile book">
+      <img src="../assets/books/kips-chalk-city.jpg" alt="Cover of Kip's Chalk City" width="600" height="960" loading="lazy">
+      <h3>Kip's Chalk City</h3>
+      <p>When a sudden summer rainstorm washes away Kip's sidewalk Chalk City, Kip finds a way to turn the wet stones and puddles into something new.</p>
+      <div class="actions"><a class="btn" href="https://www.amazon.com/dp/B0HXXYNH1B" target="_blank" rel="noopener">See it on Amazon</a></div>
+    </div>
+    <div class="tile book square">
+      <img src="../assets/books/chillys-adventure-coloring-book-1.jpg" alt="Cover of Chilly's Adventure: Coloring Book 1" width="600" height="609" loading="lazy">
+      <h3>Chilly's Adventure: Coloring Book 1</h3>
+      <p>A coloring book for little artists, with bold, easy-to-color pages and a hidden Chilly star to find on every page.</p>
+      <div class="actions"><a class="btn" href="https://www.amazon.com/dp/B0HXTZXV2L" target="_blank" rel="noopener">See it on Amazon</a></div>
+    </div>
+  </div>
+
+  <footer><a href="../">Home</a> · <a href="../studio/">etostudio</a> · <a href="../brainburst/privacy.html">BrainBurst Privacy Policy</a></footer>
+</main>
+</body>
+</html>
